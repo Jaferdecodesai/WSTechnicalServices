@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Interior finish setting-out</title>
+  <desc id="desc">A technical interior perspective with tile modules, ceiling and partition lines.</desc>
+  <rect width="1200" height="800" fill="#0B1220"/>
+  <g fill="none" stroke="#2A4A80" stroke-width="3">
+    <path d="M190 120h820v520H190z"/>
+    <path d="M190 120l280 190h540M1010 120L730 310v330M470 310v330"/>
+    <path d="M190 640l280-330M300 640l240-330M410 640l200-330M520 640l160-330M630 640l120-330M740 640l80-330M850 640l40-330"/>
+    <path d="M190 570h820M190 500h820M190 430h820M190 360h820"/>
+  </g>
+  <g fill="none" stroke="#BE9B5E" stroke-width="9">
+    <path d="M470 310h260v330H470z"/>
+    <path d="M470 398h260M470 486h260M470 574h260"/>
+  </g>
+  <g fill="#F1F2F4" font-family="monospace">
+    <text x="65" y="70" font-size="22" letter-spacing="5">LEVEL / MODULE / SEQUENCE</text>
+    <text x="65" y="750" font-size="18" fill="#8A97A8">INTERIOR PLAN 02</text>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Service check diagram</title>
+  <desc id="desc">A measured technical checklist with service connection points.</desc>
+  <rect width="1200" height="800" fill="#0B1220"/>
+  <g fill="#2A4A80">
+    <circle cx="80" cy="80" r="3"/><circle cx="160" cy="80" r="3"/><circle cx="240" cy="80" r="3"/><circle cx="320" cy="80" r="3"/><circle cx="400" cy="80" r="3"/><circle cx="480" cy="80" r="3"/><circle cx="560" cy="80" r="3"/><circle cx="640" cy="80" r="3"/><circle cx="720" cy="80" r="3"/><circle cx="800" cy="80" r="3"/><circle cx="880" cy="80" r="3"/><circle cx="960" cy="80" r="3"/><circle cx="1040" cy="80" r="3"/><circle cx="1120" cy="80" r="3"/>
+  </g>
+  <g fill="none" stroke="#8A97A8" stroke-width="4">
+    <rect x="170" y="150" width="860" height="500"/>
+    <path d="M170 255H1030M170 360H1030M170 465H1030M170 570H1030"/>
+    <path d="M320 150V650M880 150V650"/>
+  </g>
+  <g fill="none" stroke="#BE9B5E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M216 202l22 24 42-50M216 307l22 24 42-50M216 412l22 24 42-50M216 517l22 24 42-50"/>
+  </g>
+  <g fill="#F1F2F4" font-family="monospace">
+    <text x="190" y="120" font-size="22" letter-spacing="5">SCOPE CHECK</text>
+    <text x="360" y="215" font-size="25">ACCESS &amp; ISOLATION</text>
+    <text x="360" y="320" font-size="25">SERVICE CONNECTIONS</text>
+    <text x="360" y="425" font-size="25">OPERATIONAL TEST</text>
+    <text x="360" y="530" font-size="25">CLEAN HANDOVER</text>
+    <text x="920" y="215" font-size="20" fill="#BE9B5E">OK</text>
+    <text x="920" y="320" font-size="20" fill="#BE9B5E">OK</text>
+    <text x="920" y="425" font-size="20" fill="#BE9B5E">OK</text>
+    <text x="920" y="530" font-size="20" fill="#BE9B5E">OK</text>
+  </g>
+</svg>

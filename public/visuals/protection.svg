@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Finished area protection</title>
+  <desc id="desc">A clean technical floor plan with protected finish zones.</desc>
+  <rect width="1200" height="800" fill="#0B1220"/>
+  <g stroke="#2A4A80" stroke-width="4" fill="none">
+    <path d="M170 120h860v560H170z"/>
+    <path d="M170 260h860M170 400h860M170 540h860M385 120v560M600 120v560M815 120v560"/>
+  </g>
+  <path d="M385 260h430v280H385z" fill="#16294A" stroke="#BE9B5E" stroke-width="10"/>
+  <g fill="#BE9B5E">
+    <path d="M407 280l-22 22v30l52-52zM470 280l-85 85v30l115-115zM533 280L385 428v30l178-178zM596 280L385 491v30l241-241zM659 280L399 540h30l260-260zM722 280L462 540h30l260-260zM785 280L525 540h30l260-260z" opacity=".34"/>
+  </g>
+  <g fill="#F1F2F4" font-family="monospace">
+    <text x="65" y="75" font-size="22" letter-spacing="5">PROTECT / REVIEW / HANDOVER</text>
+    <text x="450" y="415" font-size="26">FINISHED ZONE</text>
+    <text x="65" y="745" font-size="18" fill="#8A97A8">ACCESS KEPT CLEAR</text>
+  </g>
+</svg>

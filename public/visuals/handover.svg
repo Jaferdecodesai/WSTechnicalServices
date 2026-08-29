@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Technical handover diagram</title>
+  <desc id="desc">A technical completion document with a checked status.</desc>
+  <rect width="1200" height="800" fill="#F1F2F4"/>
+  <path d="M300 90h470l130 130v490H300z" fill="#fff" stroke="#16294A" stroke-width="8"/>
+  <path d="M770 90v130h130" fill="none" stroke="#16294A" stroke-width="8"/>
+  <g stroke="#8A97A8" stroke-width="7">
+    <path d="M410 300h380M410 370h380M410 440h250M410 510h215"/>
+  </g>
+  <circle cx="790" cy="540" r="105" fill="#16294A"/>
+  <path d="M739 541l37 38 69-82" fill="none" stroke="#BE9B5E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#16294A" font-family="monospace">
+    <text x="75" y="75" font-size="22" letter-spacing="5">COMPLETION / HANDOVER</text>
+    <text x="410" y="245" font-size="31">WORK RECORD</text>
+    <text x="75" y="745" font-size="18" fill="#6C7D94">STATUS: EXPLAINED &amp; CLOSED</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Surface preparation layers</title>
+  <desc id="desc">An exploded technical view of substrate, plaster, primer and finish layers.</desc>
+  <rect width="1200" height="800" fill="#F1F2F4"/>
+  <g stroke="#16294A" stroke-width="6">
+    <path d="M220 560l430 130 330-220-430-130z" fill="#D5DAE1"/>
+    <path d="M220 465l430 130 330-220-430-130z" fill="#E4E7EB"/>
+    <path d="M220 370l430 130 330-220-430-130z" fill="#fff"/>
+    <path d="M220 275l430 130 330-220-430-130z" fill="#BE9B5E"/>
+  </g>
+  <g fill="#16294A" font-family="monospace" font-size="22">
+    <text x="70" y="70" letter-spacing="5">SURFACE BUILD-UP</text>
+    <text x="870" y="590">SUBSTRATE</text>
+    <text x="900" y="485">PLASTER</text>
+    <text x="925" y="382">PRIMER</text>
+    <text x="940" y="280">FINISH</text>
+  </g>
+</svg>
